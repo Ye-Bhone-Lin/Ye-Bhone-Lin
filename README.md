@@ -1,5 +1,5 @@
 ## Hi There! 
-🎓 **Computer Engineering Student**  
+🎓 **Master Computer Engineering Student**  
 📍 King Mongkut's University of Technology Thonburi (KMUTT)
 
 My journey revolves around understanding how machines can perceive, learn, reason, and communicate. From Large Language Models and Generative AI to Natural Language Processing, Speech Technologies, and Computer Vision, I explore the possibilities of AI and transform ideas into practical solutions.
@@ -33,12 +33,13 @@ My journey revolves around understanding how machines can perceive, learn, reaso
 
 ## Conferences 
 
-- Ye Bhone Lin*, Thura Aung*, Ye Kyaw Thu, and Thazin Myint Oo, “ASR Error Correction in
+- <ins>Ye Bhone Lin*</ins>, Thura Aung*, Ye Kyaw Thu, and Thazin Myint Oo, “ASR Error Correction in
 Low-Resource Burmese with Alignment-Enhanced Transformers using Phonetic Features,”
 Proceedings of the 20th IEEE iSAI-NLP AIoT 2025 [(Link)](https://ieeexplore.ieee.org/document/11320540?denied=)
 
-- Ye Kyaw Thu, Ye Bhone Lin*, Thura Aung*, Min Thiha Tun, Htet Arkar, Myat Oo Swe, Thet Htet San, Thazin Myint Oo, Thepchai Supnithi, “myMedi-Whisper: Construction of Burmese Medical Speech Corpus and Whisper Fine-Tuning for Clinical Dialogue ASR,” International Conference on Natural Language and Speech Processing (ICNLSP), 2026.
+- Ye Kyaw Thu, <ins>Ye Bhone Lin*</ins>, Thura Aung*, Min Thiha Tun, Htet Arkar, Myat Oo Swe, Thet Htet San, Thazin Myint Oo, Thepchai Supnithi, “myMedi-Whisper: Construction of Burmese Medical Speech Corpus and Whisper Fine-Tuning for Clinical Dialogue ASR,” International Conference on Natural Language and Speech Processing (ICNLSP), 2026.
 
+- Thura Aung, <ins>Ye Bhone Lin</ins>, Min Thiha Tun, Aung Sett Paing, Ye Kyaw Thu, Thazin Myint Oo, Aye Hninn Khine, "How Much Does the Prompt Matter for LLMs in Low-Resource Burmese Medical Question Answering?" (Under Review)
 ---
 
 ## Speaking Engagements and Training
